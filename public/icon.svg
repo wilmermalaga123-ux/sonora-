@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Sonora">
+  <rect width="512" height="512" rx="112" fill="#0B0C0E"/>
+  <circle cx="256" cy="256" r="158" fill="none" stroke="#23262E" stroke-width="10"/>
+  <circle cx="256" cy="256" r="120" fill="none" stroke="#1E2128" stroke-width="4"/>
+  <rect x="172" y="216" width="24" height="80" rx="12" fill="#F4F5F7"/>
+  <rect x="218" y="160" width="24" height="192" rx="12" fill="#F06452"/>
+  <rect x="264" y="192" width="24" height="128" rx="12" fill="#F4F5F7"/>
+  <rect x="310" y="226" width="24" height="60" rx="12" fill="#F4F5F7"/>
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "Sonora",
+  "description": "Reproductor de música minimalista con escáner de archivos de audio, listas personalizadas, ecualizador de 5 bandas, volumen independiente, temporizador de apagado y controles en pantalla de bloqueo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
