@@ -37,7 +37,7 @@ jobs:
           if [ ! -f capacitor.config.json ]; then
             printf '{"appId":"com.sonora.player","appName":"Sonora","webDir":"dist"}\n' > capacitor.config.json
           fi
-          npm install --no-save @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
+          npm install --no-save --legacy-peer-deps @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
           if [ ! -d android ]; then
             npx cap add android
           fi
